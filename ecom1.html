@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Art Factory</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Google Fonts -->
+<link rel = "stylesheet" href="ecom1.css" >
+</head>
+
+<body>  
+
+<!-- HEADER -->
+<header class="sticky top-0 bg-white/80 backdrop-blur shadow-md">
+<div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+<h1 class="text-2xl font-playfair font-bold text-purple-600">
+🎨 Art Factory
+</h1>
+
+<nav class="hidden md:flex gap-8 font-semibold text-gray-700">
+<a href="#home" class="hover:text-purple-600">Home</a>
+<a href="#products" class="hover:text-purple-600">Products</a>
+<a href="#contact" class="hover:text-purple-600">Contact</a>
+</nav>
+
+<div class="relative text-2xl">
+🛒
+<span class="cart-count">3</span>
+</div>
+
+</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero-section flex items-center justify-center text-center">
+  <div class="hero-content">
+    <h2 class="text-5xl font-playfair font-bold text-white">
+      Where Art Meets <span class="text-yellow-300">Imagination</span>
+    </h2>
+
+    <p class="mt-6 text-gray-200 text-lg max-w-2xl mx-auto">
+      Discover premium art supplies crafted for passionate artists.
+      Create, express, and inspire.
+    </p>
+
+    <a href="#products" class="btn-primary inline-block mt-10">
+      Explore Collection
+    </a>
+  </div>
+</section>
+
+
+<!-- PRODUCTS -->
+<section id="products" class="py-20 max-w-6xl mx-auto px-4">
+<h3 class="text-3xl font-playfair font-bold mb-12 text-center">
+Featured Products
+</h3>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+<!-- Product 1 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<div class="product-image watercolor"></div>
+
+<h4 class="font-bold text-lg">Watercolor Set</h4>
+<p class="text-gray-500 text-sm mt-2">24 vibrant colors</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹1299</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 2 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<div class="product-image sketchbook"></div>
+<h4 class="font-bold text-lg">Sketchbook</h4>
+<p class="text-gray-500 text-sm mt-2">100 premium pages</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹449</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 3 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<div class="product-image pencilset"></div>
+<h4 class="font-bold text-lg">Pencil Set</h4>
+<p class="text-gray-500 text-sm mt-2">20 graphite pencils</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹599</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 4 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<div class="product-image brush"></div>
+<h4 class="font-bold text-lg">Brush Set</h4>
+<p class="text-gray-500 text-sm mt-2">14 premium brushes</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹899</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-gray-900 text-white text-center p-8 mt-10">
+<p class="text-lg">© 2026 Art Factory | Made for Artists 🎨</p>
+<p class="text-sm mt-2 text-gray-400">Follow your creativity.</p>
+</footer>
+</body>
+</html>
