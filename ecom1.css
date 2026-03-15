@@ -90,6 +90,75 @@ body {
     background-image: url("images/brush.jpg");
 }
 
+/* HERO SECTION FIX */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+}
 
 
+/* OFFER CONTAINER */
+.offer-container {
 
+    position: absolute;
+
+    bottom: 50px;
+    left: 0;
+
+    display: flex;
+    gap: 30px;
+
+    white-space: nowrap;
+
+    animation: scrollOffers 18s linear infinite;
+
+}
+
+
+/* OFFER BADGES (OVAL SHAPES) */
+.offer-badge {
+
+    padding: 14px 28px;
+
+    background: linear-gradient(135deg, #a855f7, #fff49e);
+
+    color: white;
+
+    font-weight: bold;
+    font-size: 16px;
+
+    border-radius: 999px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+}
+
+
+/* HOVER EFFECT */
+.offer-badge:hover {
+
+    transform: scale(1.2);
+
+    background: linear-gradient(135deg, #9333ea, #fff49e);
+
+    box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+
+}
+
+
+/* LEFT TO RIGHT SMOOTH INFINITE ANIMATION */
+@keyframes scrollOffers {
+
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-120%);
+    }
+
+}

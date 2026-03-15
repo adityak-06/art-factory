@@ -18,6 +18,7 @@
 <header class="sticky top-0 bg-white/80 backdrop-blur shadow-md">
 <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
 
+
 <h1 class="text-2xl font-playfair font-bold text-purple-600">
 🎨 Art Factory
 </h1>
@@ -26,11 +27,24 @@
 <a href="#home" class="hover:text-purple-600">Home</a>
 <a href="#products" class="hover:text-purple-600">Products</a>
 <a href="#contact" class="hover:text-purple-600">Contact</a>
+<a href="shop.html">Art Supplies Online</a>
+
+<a href="premium.html">Premium Supplies</a>
 </nav>
 
-<div class="relative text-2xl">
-🛒
-<span class="cart-count">3</span>
+
+<!-- SEARCH BAR -->
+<div class="flex flex-col">
+
+<input 
+type="text" 
+id="searchInput" 
+placeholder="Search products..." 
+class="hidden md:block border rounded-lg px-3 py-1 focus:outline-none focus:ring-2 focus:ring-purple-500"
+/>
+
+<p id="result" class="text-sm text-purple-600 mt-1"></p>
+
 </div>
 
 </div>
@@ -44,14 +58,28 @@
     </h2>
 
     <p class="mt-6 text-gray-200 text-lg max-w-2xl mx-auto">
-      Discover premium art supplies crafted for passionate artists.
-      Create, express, and inspire.
+      Explore premium art and craft supplies online for artists of every level. Create, express, and inspire with the best art supplies in India.
     </p>
 
     <a href="#products" class="btn-primary inline-block mt-10">
       Explore Collection
     </a>
   </div>
+
+
+  
+
+
+  <!-- MOVING OFFER BADGES -->
+<div class="offer-container">
+
+  <div class="offer-badge">50% OFF</div>
+  <div class="offer-badge">Buy 1 Get 1</div>
+  <div class="offer-badge">Free Shipping</div>
+  <div class="offer-badge">New Arrival</div>
+
+</div>
+
 </section>
 
 
@@ -65,8 +93,7 @@ Featured Products
 
 <!-- Product 1 -->
 <div class="product-card bg-white p-6 rounded-2xl shadow text-center">
-<div class="product-image watercolor"></div>
-
+<img src="images/watercolor.jpg" alt="Watercolor Set" class="product-image">
 <h4 class="font-bold text-lg">Watercolor Set</h4>
 <p class="text-gray-500 text-sm mt-2">24 vibrant colors</p>
 <p class="text-purple-600 font-bold text-xl mt-4">₹1299</p>
@@ -75,7 +102,7 @@ Featured Products
 
 <!-- Product 2 -->
 <div class="product-card bg-white p-6 rounded-2xl shadow text-center">
-<div class="product-image sketchbook"></div>
+<img src="images/sketchbook.jpg" alt="Sketchbook" class="product-image">
 <h4 class="font-bold text-lg">Sketchbook</h4>
 <p class="text-gray-500 text-sm mt-2">100 premium pages</p>
 <p class="text-purple-600 font-bold text-xl mt-4">₹449</p>
@@ -84,19 +111,55 @@ Featured Products
 
 <!-- Product 3 -->
 <div class="product-card bg-white p-6 rounded-2xl shadow text-center">
-<div class="product-image pencilset"></div>
+<img src="images/pencilset.jpg" alt="Pencil Set" class="product-image">
 <h4 class="font-bold text-lg">Pencil Set</h4>
-<p class="text-gray-500 text-sm mt-2">20 graphite pencils</p>
+<p class="text-gray-500 text-sm mt-2">12 graphite pencils</p>
 <p class="text-purple-600 font-bold text-xl mt-4">₹599</p>
 <button class="btn-primary w-full mt-6">Add to Cart</button>
 </div>
 
 <!-- Product 4 -->
 <div class="product-card bg-white p-6 rounded-2xl shadow text-center">
-<div class="product-image brush"></div>
+<img src="images/brush.jpg" alt="Brush Set" class="product-image">
 <h4 class="font-bold text-lg">Brush Set</h4>
-<p class="text-gray-500 text-sm mt-2">14 premium brushes</p>
+<p class="text-gray-500 text-sm mt-2">8 premium brushes</p>
 <p class="text-purple-600 font-bold text-xl mt-4">₹899</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 5 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<img src="images/oilpastel.jpg" alt="Oil Pastel" class="product-image">
+<h4 class="font-bold text-lg">Oil Pastel colors</h4>
+<p class="text-gray-500 text-sm mt-2">50 rich colors</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹399</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 6 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<img src="images/canvas.jpg" alt="Canvas Board" class="product-image">
+<h4 class="font-bold text-lg">Canvas Board</h4>
+<p class="text-gray-500 text-sm mt-2">Professional quality</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹349</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 7 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<img src="images/blendingstump.jpg" alt="Blending Stumps" class="product-image">
+<h4 class="font-bold text-lg">Blending Stumps Set</h4>
+<p class="text-gray-500 text-sm mt-2">Blender for graphite</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹699</p>
+<button class="btn-primary w-full mt-6">Add to Cart</button>
+</div>
+
+<!-- Product 8 -->
+<div class="product-card bg-white p-6 rounded-2xl shadow text-center">
+<img src="images/eraser.jpg" alt="Mono Eraser Set" class="product-image">
+<h4 class="font-bold text-lg">Mono Zero Eraser</h4>
+<p class="text-gray-500 text-sm mt-2">Soft & precision erasers</p>
+<p class="text-purple-600 font-bold text-xl mt-4">₹399</p>
 <button class="btn-primary w-full mt-6">Add to Cart</button>
 </div>
 
@@ -109,5 +172,11 @@ Featured Products
 <p class="text-lg">© 2026 Art Factory | Made for Artists 🎨</p>
 <p class="text-sm mt-2 text-gray-400">Follow your creativity.</p>
 </footer>
+<input type="text" id="searchInput" placeholder="Search art supplies...">
+<p id="result"></p>
+
+<script src="script.js"></script>
+
+
 </body>
 </html>
