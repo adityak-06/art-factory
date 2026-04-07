@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Art Factory</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>  
+
+<!-- HEADER -->
+<header class="sticky top-0 bg-white/80 backdrop-blur shadow-md z-40">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <a href="index.html" class="flex items-center gap-2">
+    <img src="images/logo2.png" alt="Art Factory Logo" class="h-14 w-auto">
+    <span class="text-2xl font-playfair font-bold text-purple-600">
+        Art Factory
+    </span>
+</a>
+
+        <nav class="hidden md:flex gap-8 font-semibold text-gray-700">
+            
+
+
+            <a href="index.html" class="hover:text-purple-600">Home</a>
+            <a href="#products" class="hover:text-purple-600">Products</a>
+            <a href="#contact" class="hover:text-purple-600">Contact</a>
+            <a href="#" class="hover:text-purple-600">Premium</a>
+        </nav>
+
+        
+            <!-- SEARCH BAR -->
+            <div class="relative hidden lg:block">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search products..." 
+                    class="border rounded-lg px-3 py-1 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                />
+            </div>
+            <button id="loginBtn" onclick="location.href='login.html'"
+                class="bg-purple-600 text-white px-4 py-2 rounded">
+                Login / Signup
+                </button>
+
+            <!-- CART ICON -->
+            <a href="cart.html" class="relative hover:text-purple-600 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+                <span id="cart-count">0</span>
+            </a>
+
+            <!-- PROFILE ICON / LOGIN -->
+            <div id="profile"
+class="hidden w-10 h-10 rounded-full bg-purple-600 text-white flex items-center justify-center cursor-pointer">
+</div>
+</div>
+        </div>
+    </div>
+
+   <!-- Overlay -->
+<div id="overlay"
+class="fixed inset-0 bg-black/50 hidden z-[998] backdrop-blur-sm">
+</div>
+
+<!-- Sidebar -->
+<div id="sidebar"
+class="fixed top-0 right-[-300px] w-80 h-screen bg-white shadow-2xl p-6 z-[999] transition-all duration-300 flex flex-col">
+
+    <h3 class="text-2xl font-bold mb-1" id="userName"></h3>
+<p class="text-gray-500 mb-6" id="userEmail"></p>
+
+<hr class="mb-6">
+
+<button id="logoutBtn"
+class="mt-auto w-full bg-red-500 text-white py-3 rounded-xl hover:bg-red-600 transition">
+    Logout
+</button>
+</div>
+
+</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero-section flex items-center justify-center text-center">
+  <div class="hero-content px-4">
+    <h2 class="text-4xl md:text-6xl font-playfair font-bold text-white leading-tight">
+      Where Art Meets <span class="text-yellow-300">Imagination</span>
+    </h2>
+    <p class="mt-6 text-gray-200 text-lg max-w-2xl mx-auto">
+      Explore premium art and craft supplies online for artists of every level. Create, express, and inspire with the best art supplies in India.
+    </p>
+    <a href="#products" class="btn-primary inline-block mt-10">
+      Explore Collection
+    </a>
+  </div>
+
+  <!-- MOVING OFFER BADGES -->
+  <div class="offer-container">
+    <div class="offer-badge">50% OFF</div>
+    <div class="offer-badge">Buy 1 Get 1</div>
+    <div class="offer-badge">Free Shipping</div>
+    <div class="offer-badge">New Arrival</div>
+    <div class="offer-badge">Artist Choice</div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="py-20 max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+        <h3 class="text-3xl font-playfair font-bold mb-4">Featured Products</h3>
+        <p class="text-gray-600">Professional quality tools for your next masterpiece</p>
+    </div>
+
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Products will be injected here by JS -->
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-gray-900 text-white text-center p-12 mt-10">
+    <div class="max-w-4xl mx-auto">
+        <h4 class="text-2xl font-playfair font-bold mb-4 text-purple-400">Art Factory</h4>
+        <p class="text-lg text-gray-300">Empowering artists since 2026. Join our creative community.</p>
+        <div class="flex justify-center gap-6 mt-6">
+            <a href="#" class="text-gray-400 hover:text-white">Instagram</a>
+            <a href="#" class="text-gray-400 hover:text-white">Pinterest</a>
+            <a href="#" class="text-gray-400 hover:text-white">Facebook</a>
+        </div>
+        <p class="text-sm mt-8 text-gray-500">© 2026 Art Factory | Made for Artists 🎨</p>
+    </div>
+</footer>
+</body>
+<script src="js/script.js"></script>
+
+</html>
