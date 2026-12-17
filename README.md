@@ -15,19 +15,7 @@ A modern e-commerce web application for purchasing art supplies online. Art Fact
 - 📱 Responsive design
 - 🎨 Clean and modern UI
 
----
 
-## 🖼️ Screenshots
-
-| Home Page | Products |
-|-----------|----------|
-| *(Add Screenshot)* | *(Add Screenshot)* |
-
-| Cart | Checkout |
-|------|-----------|
-| *(Add Screenshot)* | *(Add Screenshot)* |
-
----
 
 ## 🛠️ Tech Stack
 
@@ -119,10 +107,6 @@ Through this project I gained hands-on experience with:
 ## 👨‍💻 Author
 
 **Aditya Kulkarni**
-
-LinkedIn: *(Add Link)*
-
-GitHub: *(Add Link)*
 
 ---
 
